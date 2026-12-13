@@ -1,6 +1,6 @@
 # 直接扫描基线
 
-贡献人 唐宇天，负责 Issue [#2](https://github.com/rootrisk/feature-overlap-search/issues/2) 的 `algorithms/scan.py` 与本小节，对应分支 `feat/scan` 与 PR [#8](https://github.com/rootrisk/feature-overlap-search/pull/8)，审查人古哲。
+贡献人 唐宇天，负责 Issue [#2](https://github.com/rootrisk/feature-overlap-search/issues/2) 的 `algorithms/scan.py` 与本小节，对应分支 `feat/scan` 与 PR [#8](https://github.com/rootrisk/feature-overlap-search/pull/8)，审查人李程浩。
 
 ## 基线的定位
 

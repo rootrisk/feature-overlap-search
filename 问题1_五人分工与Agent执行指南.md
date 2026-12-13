@@ -25,15 +25,15 @@ cd feature-overlap-search
 1. 先打开对应 Issue 查看进展，再检查仓库现有代码、分支和未提交改动。已有实现时在原模块补齐。有对应任务分支时沿用该分支，首次开发从 `main` 创建表中的建议分支。
 2. 本次只实现派给你的模块及其报告小节。若依赖的模块还没到位，按共享接口开发，用内存样例、独立用例或小规模干跑验证当前能验证的部分，记录后续联调需要的分支和命令。
 3. 报告中写清方法、结果和你负责部分的贡献。将待实测的数据标为待测，最终验收以实际运行结果为准。
-4. 完成后输出改动文件、运行命令与结果、仍待验收的事项和 PR 描述。PR 以任务分支为来源、`main` 为目标，在描述中写入对应的 `Closes #编号`，例如李程浩的任务使用 `Closes #1`。按表中分工审查，通过后合并。
+4. 完成后输出改动文件、运行命令与结果、仍待验收的事项和 PR 描述。PR 以任务分支为来源、`main` 为目标，在描述中写入对应的 `Closes #编号`，例如李程浩的任务使用 `Closes #1`。所有 PR 统一由组长李程浩审查，通过后合并。
 
 | Issue | 负责人 | 建议分支 | 审查人 | 报告草稿 |
 | --- | --- | --- | --- | --- |
-| [#1 命令行与集成](https://github.com/rootrisk/feature-overlap-search/issues/1) | 李程浩（组长） | `feat/cli-io` | 刘恒星 | `docs/report/01-problem.md` |
-| [#2 直接扫描](https://github.com/rootrisk/feature-overlap-search/issues/2) | 唐宇天 | `feat/scan` | 古哲 | `docs/report/02-scan.md` |
-| [#3 排序索引](https://github.com/rootrisk/feature-overlap-search/issues/3) | 郑敦凯 | `feat/sorted-index` | 唐宇天 | `docs/report/03-index.md` |
-| [#4 正确性测试](https://github.com/rootrisk/feature-overlap-search/issues/4) | 古哲 | `test/search-correctness` | 李程浩 | `docs/report/04-validation.md` |
-| [#5 性能实验](https://github.com/rootrisk/feature-overlap-search/issues/5) | 刘恒星 | `perf/search-benchmark` | 郑敦凯 | `docs/report/05-benchmarks.md` |
+| [#1 命令行与集成](https://github.com/rootrisk/feature-overlap-search/issues/1) | 李程浩（组长） | `feat/cli-io` | 李程浩（组长） | `docs/report/01-problem.md` |
+| [#2 直接扫描](https://github.com/rootrisk/feature-overlap-search/issues/2) | 唐宇天 | `feat/scan` | 李程浩（组长） | `docs/report/02-scan.md` |
+| [#3 排序索引](https://github.com/rootrisk/feature-overlap-search/issues/3) | 郑敦凯 | `feat/sorted-index` | 李程浩（组长） | `docs/report/03-index.md` |
+| [#4 正确性测试](https://github.com/rootrisk/feature-overlap-search/issues/4) | 古哲 | `test/search-correctness` | 李程浩（组长） | `docs/report/04-validation.md` |
+| [#5 性能实验](https://github.com/rootrisk/feature-overlap-search/issues/5) | 刘恒星 | `perf/search-benchmark` | 李程浩（组长） | `docs/report/05-benchmarks.md` |
 
 ## 共享接口
 
